@@ -1219,6 +1219,7 @@ A user using our app can be both a user requester(code requested to be completed
 ***
 
 ## **LICENSE: GNU General Public License v3.0**
+https://github.com/CMPUT301W18T10/Y2K/blob/master/LICENSE
 
 
 **Competitive Products:**
