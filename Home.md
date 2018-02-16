@@ -351,7 +351,7 @@ Goal: Allow the UserR to edit task information
 
 Triggers: UserR selects on tasks from the requested task list.
 
-Precondition: Tasks page successfully loaded and UserR can select on tasks
+Precondition: Tasks page successfully loaded, UserR can select on tasks, and the task has not been bidded on yet
 
 Postcondition: UserR’s is shown task information.
 
