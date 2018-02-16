@@ -1113,11 +1113,11 @@ USER PROFILE
 
 CONNECTIVITY ()
 	-implement elastic search for data storage
-        - User will be able to add tasks while off l
+        -offline changes made by user will now be updated when the user regains connectivity
 
 MAINPAGE
 	-UI  for either requesting a task or searching for an existing task (provider)
-	-Logout 
+	-Intents for searching/requesting for search will allow User to post or receive a task
 
 HOMEPAGE
 	-UI for viewing details of a task(requested) or a task(provided) 
@@ -1125,21 +1125,41 @@ HOMEPAGE
 
 ADD TASK
 	-UI for the requester to add details of the task, optional picture, a location, and a title for the task
-	-Intent to return to homepage 
-	-intent to go to the Add Photograph page
+	-User can now add Task to Syn-Tax for providers to big
 
 VIEW TASK PROVIDED
 	-UI for allowing the user provider to view task details and enter a bid  on a task
-	- Intent to return to home page, or intent to return to search page
+	- User provider can successfully bid on a task after viewing details
 
 VIEW TASK REQUESTED
 	-UI for allowing the user requested to view tasks they have provided 
-	- intent to Locations page
+	- User can successfully view tasks they requested/provided and can navigate between mainpage and task pages
 
 SEARCH
 	-UI to search for existing requests 
-		-implements elastic search 
-		- Intent to go to View Task Provided page
+	-implements elastic search 
+	- Intent to go to View Task Provided page
+
+LOCATION
+	-UI to allow user to add a location/ view a location/ edit location to a task
+	- intents to navigate back to initial screen(view task requester, add task and view task provider) when location has been viewed/edited/added
+	- implements a google maps api
+        - User Requested can add a location and User Provider can view location of task requested
+PHOTOGRAPHY
+	- UI to allow user to add/edit  a photo
+	-Intents to return back to initial screen
+	- implements bitmaps to get users image (image is a png)
+DOCUMENTATION
+        - Each code file will have a detailed description of its use and/or issues with its funcitonality
+        - Provide Javadoc documentation for the classes
+
+UML DIAGRAMS
+        - Finalize the UML diagram with details on methods and attributes
+
+All Intents should now successfully redirect the User to the appropriate pages to allow User to navigate the App, request/provide services.
+
+Create a product demonstration of Syn-Tax
+       
 ***
 ***
 ***
