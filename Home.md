@@ -958,3 +958,14 @@ Exception:
 Qualities: NONE
 
 Relevant Artifacts: US 01.04.01
+
+
+
+
+***
+***
+***
+# **Storyboard**
+![](https://github.com/CMPUT301W18T10/Y2K/blob/master/doc/301STORYBOARD.png)
+
+***
