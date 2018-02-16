@@ -1129,8 +1129,12 @@ A user using our app can be both a user requester(code requested to be completed
 
 ●      27= delete photo- deleting a photo to a task
 
+***
 
+## **LICENSE: GNU General Public License v3.0**
 
+**Competitive Products:**
+* https://ca.edubirdie.com
 
 ***
 ***
