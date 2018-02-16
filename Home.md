@@ -1158,7 +1158,8 @@ UML DIAGRAMS
 
 All Intents should now successfully redirect the User to the appropriate pages to allow User to navigate the App, request/provide services.
 
-Create a product demonstration of Syn-Tax
+Create a product demonstration of Syn-Tax for potential users showing all its functionalities
+Create a product promotional video of Syn-Tax to garner attention and interest in the app.
        
 ***
 ***
