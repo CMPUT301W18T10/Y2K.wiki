@@ -1075,6 +1075,15 @@ PHOTOGRAPHY
 	- implements bitmaps to get users image (image is a png)
 
 
+DOCUMENTATION
+        - Each code file will have a detailed description of its use and/or issues with its funcitonality
+        - Provide Javadoc documentation for the classes
+
+UML DIAGRAMS
+        - Start and continuously edit UML diagram with details on methods and attributes
+       
+
+
 ***
 
 ### **Planning For Project Part 5:**
@@ -1086,6 +1095,48 @@ USER STORIES:
 US 01.03.01, US 05.01.01, US 05.06.01, US 07.01.01, US 07.02.01, US 05.07.01, US 04.02.01, 
 US 05.03.01
 
+LOGIN PAGE
+	-UI will now allow User to choose to create a new account or login to existing account using Intents to open corresponding activities
+LOGIN
+	-UI for entering account username and password
+	-UI will allow user ( pending correct input) to log in to account
+
+CREATE ACCOUNT
+	-UI for entering personal details
+	-User will be able to create a new profile ( pending valid inputs)
+
+USER PROFILE
+	-View and edit details of user profile
+
+CONNECTIVITY ()
+	-implement elastic search for data storage
+        - User will be able to add tasks while off l
+
+MAINPAGE
+	-UI  for either requesting a task or searching for an existing task (provider)
+	-Logout 
+
+HOMEPAGE
+	-UI for viewing details of a task(requested) or a task(provided) 
+	-Intent to go to to the add task page
+
+ADD TASK
+	-UI for the requester to add details of the task, optional picture, a location, and a title for the task
+	-Intent to return to homepage 
+	-intent to go to the Add Photograph page
+
+VIEW TASK PROVIDED
+	-UI for allowing the user provider to view task details and enter a bid  on a task
+	- Intent to return to home page, or intent to return to search page
+
+VIEW TASK REQUESTED
+	-UI for allowing the user requested to view tasks they have provided 
+	- intent to Locations page
+
+SEARCH
+	-UI to search for existing requests 
+		-implements elastic search 
+		- Intent to go to View Task Provided page
 ***
 ***
 ***
