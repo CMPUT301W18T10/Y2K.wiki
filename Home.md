@@ -962,7 +962,7 @@ Relevant Artifacts: US 01.04.01
 ***
 ***
 ***
-## Screenshots of User Interfaces for Individual Pages ##
+## 2.Screenshots of User Interfaces for Individual Pages ##
 
 ### Login Page ### 
 ![](https://github.com/CMPUT301W18T10/Y2K/blob/master/doc/login.PNG)
@@ -1001,7 +1001,7 @@ Relevant Artifacts: US 01.04.01
 ***
 ***
 ***
-# **2. StoryBoard**
+# **StoryBoard**
 ![](https://github.com/CMPUT301W18T10/Y2K/blob/master/doc/301STORYBOARD.png)
 
 ***
