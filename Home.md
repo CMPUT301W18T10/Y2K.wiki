@@ -991,6 +991,9 @@ Relevant Artifacts: US 01.04.01
 ### View Task Page(Requester Perspective) ###
 ![](https://github.com/CMPUT301W18T10/Y2K/blob/master/doc/viewtask.PNG)
 
+### View List of Bids ###
+![](https://github.com/CMPUT301W18T10/Y2K/blob/master/doc/bidlist.PNG)
+
 ### Search Page ###
 ![](https://github.com/CMPUT301W18T10/Y2K/blob/master/doc/search.PNG)
 
