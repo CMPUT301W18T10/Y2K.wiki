@@ -1050,11 +1050,18 @@ MAINPAGE
 HOMEPAGE
 	-UI for viewing details of a task(requested) or a task(provided) 
 	-Intent to go to to the add task page
+
         
 ADD TASK
 	-UI for the requester to add details of the task, optional picture, a location, and a title for the task
 	-Intent to return to homepage 
 	-Intent to go to the Photograph page
+
+EDIT TASK 
+      - UI for the user requester to edit details of the task, optional picture, location, description, status,
+       and a title for the task as long as it has no bids - Intent to go to the Photograph page
+      - Intent to go to the Location page 
+      - Intent to go back to the Task page
 
 VIEW TASK PROVIDED
 	- UI for allowing the user provider to view task details and enter a bid  on a task
