@@ -1044,37 +1044,40 @@ CONNECTIVITY ()
 MAINPAGE
 	-UI  for either requesting a task or searching for an existing task (provider)
 	-Logout 
+        -Intent to go to the homepage
+
 
 HOMEPAGE
 	-UI for viewing details of a task(requested) or a task(provided) 
 	-Intent to go to to the add task page
-
+        
 ADD TASK
 	-UI for the requester to add details of the task, optional picture, a location, and a title for the task
 	-Intent to return to homepage 
-	-intent to go to the Add Photograph page
+	-Intent to go to the Photograph page
 
 VIEW TASK PROVIDED
-	-UI for allowing the user provider to view task details and enter a bid  on a task
+	- UI for allowing the user provider to view task details and enter a bid  on a task
 	- Intent to return to home page, or intent to return to search page
 
 VIEW TASK REQUESTED
 	-UI for allowing the user requested to view tasks they have provided 
-	- intent to Locations page
+	- Intent to Location page
 
 SEARCH
 	-UI to search for existing requests 
-		-implements elastic search 
-		- Intent to go to View Task Provided page
+	-implements elastic search 
+	- Intent to go to View Task Provided page
 
 LOCATION
 	-UI to allow user to add a location/ view a location/ edit location to a task
-	- intents to navigate back to initial screen(view task requester, add task and view task provider) when location has been viewed/edited/added
-	- implements a google maps api
+	- Intents to navigate back to initial screen(view task requester, add task and view task provider) when  
+          location has been viewed/edited/added
+	- Implements a google maps api
 
 PHOTOGRAPHY
 	- UI to allow user to add/edit  a photo
-	-Intents to return back to initial screen
+	- Intents to return back to initial screen
 	- implements bitmaps to get users image (image is a png)
 
 
@@ -1100,6 +1103,8 @@ US 05.03.01
 
 LOGIN PAGE
 	-UI will now allow User to choose to create a new account or login to existing account using Intents to open corresponding activities
+
+
 LOGIN
 	-UI for entering account username and password
 	-UI will allow user ( pending correct input) to log in to account
@@ -1124,16 +1129,27 @@ HOMEPAGE
 	-Intent to go to to the add task page
 
 ADD TASK
-	-UI for the requester to add details of the task, optional picture, a location, and a title for the task
-	-User can now add Task to Syn-Tax for providers to big
+	-UI for the requester to add details of the task, optional picture, a location, title, description, for  
+         the task.
+	-User can now add Task to Syn-Tax for providers to bid
+        - Intent to go to the Photograph page
+        - Intent to go to the Location page
+        - Intent to go to back to the homepage
+
+EDIT TASK
+        -UI for the user requester to edit details of the task, optional picture, location, description, status,   
+         and a title for the task as long as it has no bids
+       - Intent to go to the Photograph page
+       - Intent to go to the Location page
+       - Intent to go back to the Task page
 
 VIEW TASK PROVIDED
-	-UI for allowing the user provider to view task details and enter a bid  on a task
+	- UI for allowing the user provider to view task details and enter a bid  on a task
 	- User provider can successfully bid on a task after viewing details
 
 VIEW TASK REQUESTED
 	-UI for allowing the user requested to view tasks they have provided 
-	- User can successfully view tasks they requested/provided and can navigate between mainpage and task pages
+	- User can successfully view tasks they requested/provided and can navigate between mainpage and task page
 
 SEARCH
 	-UI to search for existing requests 
@@ -1142,12 +1158,14 @@ SEARCH
 
 LOCATION
 	-UI to allow user to add a location/ view a location/ edit location to a task
-	- intents to navigate back to initial screen(view task requester, add task and view task provider) when location has been viewed/edited/added
+	- intents to navigate back to initial screen(view task requester, add task and view task provider) when 
+          location has been viewed/edited/added
 	- implements a google maps api
         - User Requested can add a location and User Provider can view location of task requested
+
 PHOTOGRAPHY
 	- UI to allow user to add/edit  a photo
-	-Intents to return back to initial screen
+	- Intents to return back to initial screen
 	- implements bitmaps to get users image (image is a png)
 DOCUMENTATION
         - Each code file will have a detailed description of its use and/or issues with its funcitonality
@@ -1189,31 +1207,34 @@ A user using our app can be both a user requester(code requested to be completed
 
 ●      2= create account
 
-●      3= select home page options- the home page options are eitehr                                          selecting the "Share Code" or "Find                                       Code"
+●      3= select home page options- the home page options are either                                          
+          selecting the "Share Code" or "Find Code"
 
-●      4= view user profile- viewing the user profile information which                               include first and last name, a username and                              contact information 
+●      4= view user profile- viewing the user profile information which include
+          first and last name, a username and contact information 
 
-●      5= edit user profile-
+●      5= edit user profile- edit details of user contact information
 
-●      6= view task page- allows userProvider to view the requested                                tasks theyve bidded on 
+●      6= view task page- allows userProvider to view the requested tasks theyve bidded on 
 
-●      7= select task- selecting a task
+●      7= select task- selecting a task 
 
 ●      8= add task- add a new task
 
 ●      9= view requested tasks- view tasks a userrequester has requested
 
-●      10= edit requested tasks - allows userrequester to edit their                                      requested tasks
+●      10= edit requested tasks - allows userrequester to edit their requested tasks
 
-●      11= view provided tasks- allows user provider to view their                                        bidded on tasks
+●      11= view provided tasks- allows user provider to view their bidded on tasks
 
-●      12= change status to bidded-changing the status of a task to                                         bidded when a task is bidded on
+●      12= change status to bidded-changing the status of a task to bidded when a task is bidded on
 
-●      13= change status to assigned- change status of a task to                                               assigned when a task has been                                            assigned
+●      13= change status to assigned- change status of a task to assigned when a task has been                                             
+           assigned
 
-●      14= change status to done- change status of a task to done when                                      its been completed
+●      14= change status to done- change status of a task to done when its been completed
 
-●      15= change status to requested- change status of a task to                                               requested when a task is                                                 requested
+●      15= change status to requested- change status of a task to requested when a task is requested
 
 ●      16= accept bid- accept a bid on a task
 
@@ -1231,8 +1252,7 @@ A user using our app can be both a user requester(code requested to be completed
 
 ●      23= notify- when new task is added 
 
-●      24= retrieval- retrieve edited or added task information when    
-                     user makes changes offline
+●      24= retrieval- retrieve edited or added task information when user makes changes offline
 
 ●      25= connectivity- be able to make changes to a task when offline
 
