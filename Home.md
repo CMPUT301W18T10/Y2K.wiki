@@ -1,10 +1,10 @@
 Welcome to the Y2K wiki!
 
 
-# **USE CASES**
+# **1. USE CASES**
 
 
-## **Name: 1**
+### **Name: 1**
 
 Participating actors: User, 2
 
@@ -56,7 +56,7 @@ Relevant Artifacts: NONE
 ***
 
 
-## **Name: 2**
+### **Name: 2**
 
 Participating actors: User, 1
 
@@ -110,7 +110,7 @@ Relevant Artifacts: US 03.01.01, US 03.02.01
 
 
 ***
-## **Name: 3**
+### **Name: 3**
 
 Participating actors: User, 1, 2, 4, 6, 8, 19
 
@@ -144,7 +144,7 @@ Relevant Artifacts: US 03.03.01
 
 
 ***
-## **Name: 4**
+### **Name: 4**
 
 Participating actors: User, 3
 
@@ -173,7 +173,7 @@ Relevant Artifacts: US 03.03.01
 
 
 ***
-## **Name: 5**
+### **Name: 5**
 
 Participating actors: User, 5
 
@@ -207,7 +207,7 @@ Relevant Artifacts: US 03.02.01 US 03.03.01
 
 
 ***
-## **Name: 6**
+### **Name: 6**
 
 Participating actors: User, 3, 4, 7, 8, 9, 11, 19
 
@@ -235,7 +235,7 @@ Relevant Artifacts: US 02.01.01, US 01.02.01
 
 
 ***
-## **Name: 7**
+### **Name: 7**
 
 Participating actors: User, 4, 6, 8, 9, 11, 19
 
@@ -271,7 +271,7 @@ Relevant Artifacts: US 02.01.01, US 01.02.01, US 05.04.01
 
 
 ***
-## **Name: 8**
+### **Name: 8**
 
 Participating actors: UserR, 3, 6, 21, 26
 
@@ -309,7 +309,7 @@ Relevant Artifacts: US 01.01.01, US 01.01.02, US 01.01.03, US 02.02.01, US 08.01
 
 
 ***
-## **Name: 9**
+### **Name: 9**
 
 Participating actors: UserR, 6, 7, 10, 20
 
@@ -343,7 +343,7 @@ Relevant Artifacts: US 02.01.01, US 05.05.01, US 06.02.01, US 09.02.01, US 10.02
 
 
 ***
-## **Name: 10**
+### **Name: 10**
 
 Participating actors: UserR, 6, 7, 9, 16, 17, 22, 26, 27
 
@@ -378,7 +378,7 @@ Relevant Artifacts: US 01.03.01, US 08.01.01
 
 
 ***
-## **Name: 11**
+### **Name: 11**
 
 Participating actors: UserP, 6, 7, 19, 20
 
@@ -412,7 +412,7 @@ Relevant Artifacts: US 02.01.01, US 05.02.01, US 06.01.01
 
 
 ***
-## **Name: 12**
+### **Name: 12**
 
 Participating actors: UserP, 6, 11, 19
 
@@ -448,7 +448,7 @@ Relevant Artifacts: US 05.01.01, US 02.02.01
 
 
 ***
-## **Name: 13**
+### **Name: 13**
 
 Participating actors: UserR, 6, 9,16, 17, 18
 
@@ -482,7 +482,7 @@ Relevant Artifacts: US 05.06.01, US 02.02.01
 
 
 ***
-## **Name: 14**
+### **Name: 14**
 
 Participating actors: UserR, 6, 10
 
@@ -514,7 +514,7 @@ Relevant Artifacts: US 07.01.01, US 02.02.01
 
 
 ***
-## **Name: 15**
+### **Name: 15**
 
 Participating actors: UserR, 6, 9
 
@@ -545,7 +545,7 @@ Relevant Artifacts: US 07.02.01
 
 
 ***
-## **Name: 16**
+### **Name: 16**
 
 Participating actors: UserR, 6, 9, 17
 
@@ -575,7 +575,7 @@ Relevant Artifacts: US 05.06.01
 
 
 ***
-## **Name: 17**
+### **Name: 17**
 
 Participating actors: UserR, 6, 9, 16
 
@@ -605,7 +605,7 @@ Relevant Artifacts: US 05.07.01
 
 
 ***
-## **Name: 18**
+### **Name: 18**
 
 Participating actors: UserR, 6, 9, 16
 
@@ -635,7 +635,7 @@ Relevant Artifacts: US 05.06.01
 
 
 ***
-## **Name: 19**
+### **Name: 19**
 
 Participating actors: UserP, 4, 6, 11, 12, 20
 
@@ -670,7 +670,7 @@ Relevant Artifacts: US 04.01.01, US 04.02.01
 
 
 ***
-## **Name: 20**
+### **Name: 20**
 
 Participating actors: User, 8, 9, 11
 
@@ -701,7 +701,7 @@ Relevant Artifacts: US 10.02.01
 
 
 ***
-## **Name: 21**
+### **Name: 21**
 
 Participating actors: UserR, 8
 
@@ -731,7 +731,7 @@ Relevant Artifacts: US 10.01.01
 
 
 ***
-## **Name: 22**
+### **Name: 22**
 
 Participating actors: UserR, 10, 20
 
@@ -763,7 +763,7 @@ Relevant Artifacts: US 10.01.01
 
 
 ***
-## **Name: 23**
+### **Name: 23**
 
 Participating actors: UserP, 4, 9, 11, 19
 
@@ -796,7 +796,7 @@ Relevant Artifacts: US 05.03.01
 
 
 ***
-## **Name: 24**
+### **Name: 24**
 
 Participating actors: User, 4, 6, 19
 
@@ -826,7 +826,7 @@ Relevant Artifacts: US 03.03.01
 
 
 ***
-## **Name: 25**
+### **Name: 25**
 
 Participating actors: UserR, 4, 6, 8
 
@@ -861,7 +861,7 @@ Relevant Artifacts: US 08.01.01
 
 
 ***
-## **Name: 26**
+### **Name: 26**
 
 Participating actors: UserR, 8, 10
 
@@ -890,7 +890,7 @@ Relevant Artifacts: US 09.01.01
 
 
 ***
-## **Name: 27**
+### **Name: 27**
 
 Participating actors: UserR, 8, 10
 
@@ -923,7 +923,7 @@ Relevant Artifacts: US 09.02.01 US 09.03.01
 
 
 ***
-## **Name: 28**
+### **Name: 28**
 
 Participating actors: UserR, 6, 7, 9, 10
 
@@ -965,7 +965,180 @@ Relevant Artifacts: US 01.04.01
 ***
 ***
 ***
-# **Storyboard**
+# **2. StoryBoard**
 ![](https://github.com/CMPUT301W18T10/Y2K/blob/master/doc/301STORYBOARD.png)
 
 ***
+***
+***
+# **3. Release Planning**
+### **Release Planning For Project Part 4:**
+
+USE CASES: 
+1, 2, 3, 4, 5, 6, 7, 8, 9, 11, 19, 20, 21, 22, 24, 25, 26, 27, 28
+
+USER STORIES: 
+US 03.01.01, US 03.02.01, US 03.03.01, US 02.01.01, US 01.02.01, US 05.04.01, US 01.01.01, 
+US 01.01.02, US 01.01.03, US 02.02.01, US 08.01.01, US 02.01.01, US 05.05.01, US 06.02.01, 
+US 09.02.01, US 10.02.01, US 10.03.01, US 05.02.01, US 06.01.01, US 04.01.01, US 04.02.01, 
+US 10.01.01, US 09.01.01, US 09.03.01, US 01.04.01
+
+
+***
+LOGIN PAGE
+	-UI for choosing whether to create account or login, intent to switch to both
+
+LOGIN
+	-UI for entering account username and password
+	-Intents for navigating back out to home page as well as logging in (given correct credentials)
+
+CREATE ACCOUNT
+	-UI for entering personal details
+	-Intents for navigating back out to login as well as submitting the account creation
+
+USER PROFILE
+	-View and edit details of user profile
+
+CONNECTIVITY ()
+	-implement elastic search for data storage
+
+MAINPAGE
+	-UI  for either requesting a task or searching for an existing task (provider)
+	-Logout 
+
+HOMEPAGE
+	-UI for viewing details of a task(requested) or a task(provided) 
+	-Intent to go to to the add task page
+
+ADD TASK
+	-UI for the requester to add details of the task, optional picture, a location, and a title for the task
+	-Intent to return to homepage 
+	-intent to go to the Add Photograph page
+
+VIEW TASK PROVIDED
+	-UI for allowing the user provider to view task details and enter a bid  on a task
+	- Intent to return to home page, or intent to return to search page
+
+VIEW TASK REQUESTED
+	-UI for allowing the user requested to view tasks they have provided 
+	- intent to Locations page
+
+SEARCH
+	-UI to search for existing requests 
+		-implements elastic search 
+		- Intent to go to View Task Provided page
+
+LOCATION
+	-UI to allow user to add a location/ view a location/ edit location to a task
+	- intents to navigate back to initial screen(view task requester, add task and view task provider) when location has been viewed/edited/added
+	- implements a google maps api
+
+PHOTOGRAPHY
+	- UI to allow user to add/edit  a photo
+	-Intents to return back to initial screen
+	- implements bitmaps to get users image (image is a png)
+
+
+***
+
+### **Planning For Project Part 5:**
+
+USE CASES: 
+10, 12, 13, 14, 15, 16, 17, 18, 23 
+
+USER STORIES: 
+US 01.03.01, US 05.01.01, US 05.06.01, US 07.01.01, US 07.02.01, US 05.07.01, US 04.02.01, 
+US 05.03.01
+
+***
+***
+***
+# **4. Glossary and Information Sources:**
+**Glossary and Information Sources**:
+
+●     UserR = Requester:
+
+A the person who asks for something or who makes a request.  
+A user requester is a user who is asking for something to be done at the lowest amount, in our case, code to be completed.
+
+
+●     UserP= Provider:
+
+A person that provides something.
+A task for some amount, in our case a user provider would provide code to a code requester for a certain amount of money.
+
+
+●     User= Requester and/orProvider:
+
+A person who uses or operates something.
+A user using our app can be both a user requester(code requested to be completed) or a user provider wanting to complete code for some amount of money.                                              
+
+
+●      1= login
+
+●      2= create account
+
+●      3= select home page options- the home page options are eitehr                                          selecting the "Share Code" or "Find                                       Code"
+
+●      4= view user profile- viewing the user profile information which                               include first and last name, a username and                              contact information 
+
+●      5= edit user profile-
+
+●      6= view task page- allows userProvider to view the requested                                tasks theyve bidded on 
+
+●      7= select task- selecting a task
+
+●      8= add task- add a new task
+
+●      9= view requested tasks- view tasks a userrequester has requested
+
+●      10= edit requested tasks - allows userrequester to edit their                                      requested tasks
+
+●      11= view provided tasks- allows user provider to view their                                        bidded on tasks
+
+●      12= change status to bidded-changing the status of a task to                                         bidded when a task is bidded on
+
+●      13= change status to assigned- change status of a task to                                               assigned when a task has been                                            assigned
+
+●      14= change status to done- change status of a task to done when                                      its been completed
+
+●      15= change status to requested- change status of a task to                                               requested when a task is                                                 requested
+
+●      16= accept bid- accept a bid on a task
+
+●      17= decline bids- decline a bid on a task
+
+●      18= clear other bids- clear other bids on a task
+
+●      19= search- search for a task
+
+●      20= view location- view a location of a task
+
+●      21= add location- add a location to a task
+
+●      22= edit location- edit a location of a task
+
+●      23= notify- when new task is added 
+
+●      24= retrieval- retrieve edited or added task information when    
+                     user makes changes offline
+
+●      25= connectivity- be able to make changes to a task when offline
+
+●      26= add photo- adding a photo to a task
+
+●      27= delete photo- deleting a photo to a task
+
+
+
+
+***
+***
+***
+# **WOW FACTOR**
+
+This program allows paid programming attended by the programmer for the requesting customer.
+
+Customer: Party requesting the code to be completed.
+
+Programmer: Party completing the requesting code.
