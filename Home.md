@@ -10,6 +10,14 @@ The team consists of:
 
 ***
 
+### **WOW FACTOR**
+This program allows paid programming attended by the programmer for the requesting customer.
+
+Customer: Party requesting the code to be completed.
+
+Programmer: Party completing the requesting code.
+***
+
 # **Reference Documentation**
 [User Stories](https://github.com/CMPUT301W18T10/Y2K/wiki/User-Stories)
 ***
