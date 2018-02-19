@@ -11,7 +11,7 @@ The team consists of:
 ***
 
 # **Reference Documentation**
-[User Stories]()
+[User Stories](https://github.com/CMPUT301W18T10/Y2K/blob/master/doc/User%20Stories.txt)
 ***
 
 # **Meeting Minutes**
