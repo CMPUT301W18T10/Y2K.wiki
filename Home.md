@@ -15,7 +15,7 @@ The team consists of:
 ***
 
 # **Meeting Minutes**
-[Google Document of Lab Meeting Minutes]()
+[Google Document of Lab Meeting Minutes](https://docs.google.com/document/d/1EQBUO0GUGlZouvadhKuvXUBvwMgrWE14zMGGVbrAY1w/edit#)
 ***
 
 # **Project Part 2**
