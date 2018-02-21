@@ -29,7 +29,7 @@ Programmer: Party completing the requesting code.
 # **Project Part 2**
 1. [Requirements Specification](https://github.com/CMPUT301W18T10/Y2K/wiki/Requirements-Specification)
 2. [User Interface Mockup and Storyboard](https://github.com/CMPUT301W18T10/Y2K/wiki/UI-Interface-Mockup-and-Storyboard)
-3. [Release Planning](https://github.com/CMPUT301W18T10/Y2K/wiki/Release-Planning)
+3. [Release Planning](https://docs.google.com/spreadsheets/d/1As4Y5j0iohDA0Nb6h1mJskIvIFFfQvQymF55CeZ2hos/edit?ts=5a8cdec7#gid=0)
 4. [Glossary and information Sources](https://github.com/CMPUT301W18T10/Y2K/wiki/Glossary-and-information-Sources)
 
 
