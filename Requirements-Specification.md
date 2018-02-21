@@ -27,13 +27,14 @@ Alternate flow: NONE
 
 Exception:
 
-7. Information requirements when logging in is incorrect.
-(i.e. missing information or not recognized)
+7. Information requirements when logging in is incorrect
+(i.e. missing information or not recognized).
 
-7.1  System display an error.
+7.1 System display an error.
 
-7.2  System returns to step 2 or system prompts user to create an account.
+7.2 System returns to step 2 or system prompts user to create an account.
 
+<br />
 
 Qualities: NONE
 
@@ -73,13 +74,14 @@ Alternate flow: NONE
 
 Exception:
 
-10.  Information requirements when creating an account is incorrect. 
+10. Information requirements when creating an account is incorrect. 
 (i.e. missing information)
 
 10.1 System displays an error.
 
 10.2 System returns to step 1.
 
+<br />
 
 4.   Username is not unique.
 
@@ -87,6 +89,7 @@ Exception:
 
 4.2  System returns to step 3.
  
+<br />
 
 Qualities: NONE
 
@@ -120,17 +123,33 @@ Alternate flow:
 2. System prompts user to either Find a code or Share a code
 3. User then Selects Share a home
 
-Exception:
+Exception(Basic Flow):
 
 1.   User contact information is not shown on the homepage.
  
 1.1  System displays an error.
 
+<br />
 
 3.   User selects a homepage option and nothing occurs
 
 3.1  System displays an error.
 
+<br />
+
+Exception(Alternate Flow):
+
+1.   User contact information is not shown on the homepage.
+ 
+1.1  System displays an error.
+
+<br />
+
+3.   User selects a homepage option and nothing occurs
+
+3.1  System displays an error.
+
+<br />
 
 Qualities: NONE
 
@@ -165,6 +184,8 @@ Exception:
 1.   User is missing information on their user account.
 
 1.1  System displays an error.
+
+<br />
 
 Qualities: NONE
 
@@ -202,11 +223,13 @@ Exception:
 
 1.1  System displays an error.
 
+<br />
 
 4.   User is not able to edit their contact information.
 
 4.1  System displays an error.
 
+<br />
 
 Qualities: NONE
 
@@ -242,6 +265,7 @@ Exception:
 
 1.1  System displays an error.
 
+<br />
 
 Qualities: NONE
 
@@ -275,17 +299,20 @@ Basic flow:
 
 Alternate flow: NONE
 
+
 Exception: 
 
 2.   User’s Tasks do not show correctly.
 
 2.1  System displays an error.
 
+<br />
 
 4.   User selects a task option and nothing happens.
 
 4.1  System displays an error.
 
+<br />
 
 Qualities: NONE
 
@@ -317,6 +344,8 @@ Basic flow:
 5. System add's task.
 6. Task status is set to “requested”.
 
+<br />
+
 Alternate flow:
 1. System prompts UserR to enter the information required for their new task. 
 2. UserR then clicks on the cancel task button.
@@ -331,22 +360,19 @@ Exception(Basic Flow):
 
 4.2  System returns to step 1.
 
-
-5.   Task is not added successfully.
-
-5.1  System displays an error.
-
+<br />
 
 4.   Click on the add task button and nothing occurs.
 
 4.1  System displays an error.
 
+<br />
 
 4.   Click on the add task button something unexpected occurs (i.e. takes you to the user profile).
 
 4.1  System displays an error.
 
-
+<br />
 
 4.   Task title is longer than 30 characters.
 
@@ -354,7 +380,7 @@ Exception(Basic Flow):
 
 4.2  System returns to step 1.
 
-
+<br />
 
 4.   Task description is more than 300 characters.
 
@@ -362,6 +388,13 @@ Exception(Basic Flow):
 
 4.2  System returns to step 1.
 
+<br />
+
+5.   Task is not added successfully.
+
+5.1  System displays an error.
+
+<br />
 
 Exception(Alternate Flow):
 
@@ -369,6 +402,7 @@ Exception(Alternate Flow):
 
 2.1  System displays an error.
 
+<br />
 
 Qualities: NONE
 
@@ -412,12 +446,13 @@ Exception(Basic Flow):
 
 1.1  System displays an error.
 
- 
+<br />
+
 6.   Task is not removed successfully.
 
 6.1  System displays an error.
 
-
+<br />
 
 Exception(Alternate Flow):
 
@@ -425,6 +460,8 @@ Exception(Alternate Flow):
 
 6.1  System displays an error.
 
+
+<br />
 
 Qualities: NONE
 
@@ -462,6 +499,7 @@ Exception(Basic Flow):
 
 2.1  System displays an error.
 
+<br />
 
 Exception(Alternate Flow):
 
@@ -469,11 +507,13 @@ Exception(Alternate Flow):
 
 2.1  System displays an error.
 
+<br />
 
 4.   UserR cannot select location on task description
 
 4.1  System displays an error.
 
+<br />
 
 Qualities: NONE
 
@@ -514,18 +554,21 @@ Exception(Basic Flow):
 
 1.1  System displays an error.
 
+<br />
 
-Exception(Basic Flow):
+Exception(Alternate Flow):
 
 1.   UserR’s Tasks do not show correctly.
 
 1.1  System displays an error.
 
+<br />
 
 3.   UserR cannot select location on task description.
 
 3.1  System displays an error.
 
+<br />
 
 Qualities: NONE
 
@@ -573,11 +616,13 @@ Exception(Basic Flow):
 
 1.1  System displays an error.
 
+<br />
 
 3.   UserP is selects location and nothing occurs.
 
 3.1  System displays an error.
 
+<br />
 
 Qualities: NONE
 
@@ -619,11 +664,13 @@ Exception:
 
 6.2  System returns to step 1.
 
+<br />
 
 7.   System does not update status to “bided”.
 
 7.1  System displays an error.
 
+<br />
 
 Qualities: NONE
 
@@ -661,11 +708,13 @@ Exception:
 
 3.1  System displays an error.
 
+<br />
 
 4. UserR selects on accept bid and status does not update to assigned.
 
 4.1 System displays an error.
 
+<br />
 
 Qualities: NONE
 
@@ -704,6 +753,7 @@ Exception:
 
 5.1  System displays an error.
 
+<br />
 
 Qualities: NONE
 
@@ -742,6 +792,10 @@ Exception:
 
 5.1  System displays an error.
 
+<br />
+
+Qualities: NONE
+
 Relevant Artifacts: US 07.02.01
 
 
@@ -774,6 +828,8 @@ Exception:
 2.   UserR cannot accept a bid.
 
 2.1  System displays an error.
+
+<br />
 
 Qualities: NONE
 
@@ -809,6 +865,7 @@ Exception:
 
 2.1  System displays an error.
 
+<br />
 
 Qualities: NONE
 
@@ -844,6 +901,7 @@ Exception:
 
 3.1  System displays an error.
 
+<br />
 
 Qualities: NONE
 
@@ -874,7 +932,7 @@ Basic flow:
 4. UserP enters keywords
 5. The system displays the task with task requester username, title, status, lowest bid so far (if any).
 
-Alternate flow: None
+Alternate flow: NONE
 
 Exception:
 
@@ -884,12 +942,14 @@ Exception:
 
 4.2  System prompts UserP to search again. 
 
+<br />
 
 5.   The details of a task are not viewable
 (i.e. task requesters username, title, status, and lowest bid).
 
 5.1  System displays an error.
 
+<br />
 
 Qualities: NONE
 
@@ -926,6 +986,7 @@ Exception:
 
 4.1  System displays an error.
 
+<br />
 
 Qualities: NONE
 
@@ -961,6 +1022,7 @@ Exception:
 
 3.1  System displays an error.
 
+<br />
 
 Qualities: NONE
 
@@ -997,11 +1059,13 @@ Exception:
 
 2.1  System displays an error.
 
+<br />
 
 3.   Could not display the location of the task.
 
 3.1  System display an error.
 
+<br />
 
 Qualities:  NONE
 
@@ -1037,11 +1101,13 @@ Exception:
 
 3.1  System displays an error.
 
+<br />
 
 3.   UserR not notified when there is a bid
 
 3.1  System displays an error.
 
+<br />
 
 Qualities: NONE
 
@@ -1078,6 +1144,7 @@ Exception:
 
 3.1  System displays an error.
 
+<br />
 
 Qualities: NONE
 
@@ -1118,6 +1185,7 @@ Exception:
 
 3.1  System displays an error.
 
+<br />
 
 Qualities: NONE
 
@@ -1153,6 +1221,7 @@ Exception:
 
 3.1  System displays an error.
 
+<br />
 
 Qualities: Each Photograph should be under 65536 bytes
 
@@ -1189,6 +1258,7 @@ Exception:
 
 5.1  System displays an error.
 
+<br />
 
 Qualities: Each Photograph should be under 65536 bytes
 
