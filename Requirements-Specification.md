@@ -23,16 +23,17 @@ Basic flow:
 7. User logs in
 8. System authenticates the user’s account
 
-Alternate flow: NONE]
+Alternate flow: NONE
 
 Exception:
 
 7. Information requirements when logging in is incorrect.
 (i.e. missing information or not recognized)
 
-7.1  System display an error
+7.1  System display an error.
 
-7.2  System prompts user to return to step 2 or system prompts user to create an account.
+7.2  System returns to step 2 or system prompts user to create an account.
+
 
 Qualities: NONE
 
@@ -72,18 +73,19 @@ Alternate flow: NONE
 
 Exception:
 
-10.   Information requirements when creating an account is incorrect. 
+10.  Information requirements when creating an account is incorrect. 
 (i.e. missing information)
 
-10.1 System displays an error 
+10.1 System displays an error.
 
-10.2 System returns to step 1
+10.2 System returns to step 1.
 
-4.    Username is not unique
 
-4.1  System displays an error 
+4.   Username is not unique.
 
-4.2  System returns to step 3
+4.1  System displays an error.
+
+4.2  System returns to step 3.
  
 
 Qualities: NONE
@@ -119,8 +121,16 @@ Alternate flow:
 3. User then Selects Share a home
 
 Exception:
-- User contact information is not shown on the homepage.
-- User selects a homepage option and nothing occurs
+
+1.   User contact information is not shown on the homepage.
+ 
+1.1  System displays an error.
+
+
+3.   User selects a homepage option and nothing occurs
+
+3.1  System displays an error.
+
 
 Qualities: NONE
 
@@ -151,7 +161,10 @@ Basic flow:
 Alternate flow: NONE
 
 Exception: 
-- User is missing information on their user account.
+
+1.   User is missing information on their user account.
+
+1.1  System displays an error.
 
 Qualities: NONE
 
@@ -184,8 +197,16 @@ Basic flow:
 Alternate flow: NONE
 
 Exception:
-- User is missing information on their user account.
-- User is not able to edit their contact information.
+
+1.   User is missing information on their user account.
+
+1.1  System displays an error.
+
+
+4.   User is not able to edit their contact information.
+
+4.1  System displays an error.
+
 
 Qualities: NONE
 
@@ -215,7 +236,12 @@ Basic flow:
 
 Alternate flow: NONE
 
-Exception: User’s Tasks do not show correctly.
+Exception: 
+
+1.   User’s Tasks do not show correctly.
+
+1.1  System displays an error.
+
 
 Qualities: NONE
 
@@ -250,8 +276,16 @@ Basic flow:
 Alternate flow: NONE
 
 Exception: 
-- User’s Tasks do not show correctly.
-- User selects a task option and nothing happens.
+
+2.   User’s Tasks do not show correctly.
+
+2.1  System displays an error.
+
+
+4.   User selects a task option and nothing happens.
+
+4.1  System displays an error.
+
 
 Qualities: NONE
 
@@ -278,21 +312,63 @@ Postcondition: The UserR adds their new task.
 Basic flow:
 1. System prompts UserR to enter the required and optional information for their new task. 
 2. UserR then enters information.
-3. System prompts UserR to add the task 
-4. Task status is set to “requested”.
+3. System prompts UserR to add the task .
+4. UserR add's the task.
+5. System add's task.
+6. Task status is set to “requested”.
 
 Alternate flow:
 1. System prompts UserR to enter the information required for their new task. 
 2. UserR then clicks on the cancel task button.
 3. System returns UserR back to the Task page.
 
-Exception:
-- Information requirements in adding a task is missing
-- Task is not added successfully
-- Click on the add task button and nothing occurs.
-- Click on the add task button something unexpected occurs (i.e. takes you to the user profile)
-- Task title is longer than 30 characters.
-- Task description is more than 300 characters.
+
+Exception(Basic Flow):
+
+4.   Information requirements in adding a task is missing.
+
+4.1  System displays an error.
+
+4.2  System returns to step 1.
+
+
+5.   Task is not added successfully.
+
+5.1  System displays an error.
+
+
+4.   Click on the add task button and nothing occurs.
+
+4.1  System displays an error.
+
+
+4.   Click on the add task button something unexpected occurs (i.e. takes you to the user profile).
+
+4.1  System displays an error.
+
+
+
+4.   Task title is longer than 30 characters.
+
+4.1  System displays an error.
+
+4.2  System returns to step 1.
+
+
+
+4.   Task description is more than 300 characters.
+
+4.1  System displays an error.
+
+4.2  System returns to step 1.
+
+
+Exception(Alternate Flow):
+
+2.   UserR selects the cancel button but nothing happens or something unexpected occurs.
+
+2.1  System displays an error.
+
 
 Qualities: NONE
 
@@ -304,7 +380,7 @@ Relevant Artifacts: US 01.01.01, US 01.01.02, US 01.01.03, US 02.02.01, US 08.01
 ### 9. 
 Name: **DELETE TASKS**
 
-Participating actors: UserR, 6, 7, 9, 10
+Participating actors: UserR
 
 Goal: Successfully delete existing task
 
@@ -327,12 +403,28 @@ Alternate flow:
 2. System displays the details of the existing task in the View Task page.
 3. UserR selects the delete button.
 4. System displays a confirmation pop-up.
-5. UserR selects “No”.
+5. UserR selects “NO”.
 6. Task is not deleted.
 
-Exception:
-- There are no existing tasks.
-- Task is not removed successfully
+Exception(Basic Flow):
+
+1.   There are no existing tasks.
+
+1.1  System displays an error.
+
+ 
+6.   Task is not removed successfully.
+
+6.1  System displays an error.
+
+
+
+Exception(Alternate Flow):
+
+6.   Task is removed when userR cancels selects "NO".
+
+6.1  System displays an error.
+
 
 Qualities: NONE
 
@@ -364,9 +456,24 @@ Alternate flow:
 3. UserR then selects on location
 4. System Views location on a map
 
-Exception:
-- UserR’s Tasks do not show correctly.
-- UserR cannot select location on task description
+Exception(Basic Flow):
+
+2.   UserR’s Tasks do not show correctly.
+
+2.1  System displays an error.
+
+
+Exception(Alternate Flow):
+
+2.   UserR’s Tasks do not show correctly.
+
+2.1  System displays an error.
+
+
+4.   UserR cannot select location on task description
+
+4.1  System displays an error.
+
 
 Qualities: NONE
 
@@ -380,7 +487,7 @@ Relevant Artifacts: US 02.01.01, US 05.05.01, US 06.02.01, US 09.02.01, US 10.02
 ### 11. 
 Name: **EDIT REQUESTED TASKS**
 
-Participating actors: UserR, 6, 7, 9, 16, 17, 22, 26, 27
+Participating actors: UserR
 
 Goal: Allow the UserR to edit task information
 
@@ -400,9 +507,25 @@ Alternate flow:
 3. UserR then selects on location
 4. System Views location on a map
 
-Exception:
-- UserR’s Tasks do not show correctly.
-- UserR cannot select location on task description
+
+Exception(Basic Flow):
+
+1.   UserR’s Tasks do not show correctly.
+
+1.1  System displays an error.
+
+
+Exception(Basic Flow):
+
+1.   UserR’s Tasks do not show correctly.
+
+1.1  System displays an error.
+
+
+3.   UserR cannot select location on task description.
+
+3.1  System displays an error.
+
 
 Qualities: NONE
 
@@ -436,9 +559,25 @@ Alternate flow:
 3. UserP selects location
 4. System Views location on maps
 
-Exception:
-- UserP’s Tasks information does not load correctly
-- UserP is selects location and nothing occurs
+
+Exception(Basic Flow):
+
+1.   UserP’s Tasks information does not load correctly.
+
+1.1  System displays an error.
+
+
+Exception(Basic Flow):
+
+1.   UserP’s Tasks information does not load correctly.
+
+1.1  System displays an error.
+
+
+3.   UserP is selects location and nothing occurs.
+
+3.1  System displays an error.
+
 
 Qualities: NONE
 
@@ -473,8 +612,18 @@ Basic flow:
 Alternate flow: NONE
 
 Exception: 
--  UserP enters an incorrect bid amount (Ex. “$-12”)
-- System does not update status to “bidded”
+
+6.   UserP enters an incorrect bid amount (Ex. “$-12”).
+
+6.1  System displays an error.
+
+6.2  System returns to step 1.
+
+
+7.   System does not update status to “bided”.
+
+7.1  System displays an error.
+
 
 Qualities: NONE
 
@@ -507,8 +656,16 @@ Basic flow:
 Alternate flow: None
 
 Exception:
-1. UserR selects on accept bid and other bids are not removed
-2. UserR selects on accept bid and status does not update to assigned
+
+3.   UserR selects on accept bid and other bids are not removed.
+
+3.1  System displays an error.
+
+
+4. UserR selects on accept bid and status does not update to assigned.
+
+4.1 System displays an error.
+
 
 Qualities: NONE
 
@@ -541,7 +698,12 @@ Basic flow:
 
 Alternate flow: None
 
-Exception: UserR changes status to “done” but no update to status occurs
+Exception: 
+
+5.   UserR changes status to “done” but no update to status occurs.
+
+5.1  System displays an error.
+
 
 Qualities: NONE
 
@@ -574,7 +736,11 @@ Basic flow:
 
 Alternate flow: None
 
-Exception: UserR changes status to “requested” but no update to status occurs
+Exception: 
+
+5.   UserR changes status to “requested” but no update to status occurs.
+
+5.1  System displays an error.
 
 Relevant Artifacts: US 07.02.01
 
@@ -603,7 +769,11 @@ Basic flow:
 
 Alternate flow: NONE
 
-Exception: UserR cannot accept a bid
+Exception: 
+
+2.   UserR cannot accept a bid.
+
+2.1  System displays an error.
 
 Qualities: NONE
 
@@ -633,7 +803,12 @@ Basic flow:
 
 Alternate flow: None
 
-Exception: UserR selects decline bid and bid is not removed from list of bids
+Exception: 
+
+2.   UserR selects decline bid and bid is not removed from list of bids.
+
+2.1  System displays an error.
+
 
 Qualities: NONE
 
@@ -663,7 +838,12 @@ Basic flow:
 
 Alternate flow: None
 
-Exception: Other bids are not removed when UserR selects on accept bid.
+Exception: 
+
+3.   Other bids are not removed when UserR selects on accept bid.
+
+3.1  System displays an error.
+
 
 Qualities: NONE
 
@@ -677,7 +857,7 @@ Relevant Artifacts: US 05.06.01
 ### 20. 
 Name: **SEARCH**
 
-Participating actors: UserP, 4, 6, 11, 12, 20
+Participating actors: UserP
 
 Goal: Allow UserP to search for tasks.
 
@@ -697,9 +877,19 @@ Basic flow:
 Alternate flow: None
 
 Exception:
-- The combination of the keywords the UserP is searching for does not exist.
-- The details of a task are not viewable
-(i.e. task requesters username, title, status, and lowest bid)
+
+4.   The combination of the keywords the UserP is searching for does not exist.
+
+4.1  System displays an error.
+
+4.2  System prompts UserP to search again. 
+
+
+5.   The details of a task are not viewable
+(i.e. task requesters username, title, status, and lowest bid).
+
+5.1  System displays an error.
+
 
 Qualities: NONE
 
@@ -712,7 +902,7 @@ Relevant Artifacts: US 04.01.01, US 04.02.01
 ### 21. 
 Name: **VIEW LOCATION**
 
-Participating actors: User, 8, 9, 11
+Participating actors: User
 
 Goal: View location of a certain task.
 
@@ -730,7 +920,12 @@ Basic flow:
 
 Alternate flow:  None
 
-Exception: Could not display the location of the task.
+Exception: 
+
+4.   Could not display the location of the task.
+
+4.1  System displays an error.
+
 
 Qualities: NONE
 
@@ -743,7 +938,7 @@ Relevant Artifacts: US 10.02.01
 ### 22. 
 Name: **ADD LOCATION**
 
-Participating actors: UserR, 8
+Participating actors: UserR
 
 Goal: Add location to a certain task.
 
@@ -760,7 +955,12 @@ Basic flow:
 
 Alternate flow: None
 
-Exception: Could not add a location to their task
+Exception: 
+
+3.   Could not add a location to their task.
+
+3.1  System displays an error.
+
 
 Qualities: NONE
 
@@ -774,7 +974,7 @@ Relevant Artifacts: US 10.01.01
 ### 23. 
 Name: **EDIT LOCATION**
 
-Participating actors: UserR, 10, 20
+Participating actors: UserR
 
 Goal: Edit location of a certain task.
 
@@ -791,9 +991,17 @@ Basic flow:
 
 Alternate flow: None
 
-Exception
-- Could not display the location of the task.
-- Could not edit the location of their task
+Exception:
+
+2.   Could not edit the location of their task.
+
+2.1  System displays an error.
+
+
+3.   Could not display the location of the task.
+
+3.1  System display an error.
+
 
 Qualities:  NONE
 
@@ -824,8 +1032,16 @@ Basic flow:
 Alternate flow: None
 
 Exception: 
-- UserR notified when there is no bid
-- UserR not notified when there is a bid
+
+3.   UserR notified when there is no bid
+
+3.1  System displays an error.
+
+
+3.   UserR not notified when there is a bid
+
+3.1  System displays an error.
+
 
 Qualities: NONE
 
@@ -856,7 +1072,12 @@ Basic flow:
 
 Alternate flow: NONE
 
-Exception: User selects on a username but the contact information corresponding to the username is not shown.
+Exception: 
+
+3.   User selects on a username but the contact information corresponding to the username is not shown.
+
+3.1  System displays an error.
+
 
 Qualities: NONE
 
@@ -891,7 +1112,12 @@ While offline,
 2. UserR requests to edit their tasks
 3. System then updates the task list when they regain connectivity
 
-Exception: Could not update changes when UserR regains connectivity.
+Exception: 
+
+3.   Could not update changes when UserR regains connectivity.
+
+3.1  System displays an error.
+
 
 Qualities: NONE
 
@@ -921,7 +1147,12 @@ Basic flow:
 
 Alternate flow: NONE
 
-Exception: The photograph is not viewable after being added to the task.
+Exception: 
+
+3.  The photograph is not viewable after being added to the task.
+
+3.1  System displays an error.
+
 
 Qualities: Each Photograph should be under 65536 bytes
 
@@ -952,7 +1183,12 @@ Basic flow:
 
 Alternate flow: None
 
-Exception: The photograph is still viewable after being deleted 
+Exception: 
+
+5.   The photograph is still viewable after being deleted.
+
+5.1  System displays an error.
+
 
 Qualities: Each Photograph should be under 65536 bytes
 
