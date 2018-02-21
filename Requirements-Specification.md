@@ -1078,7 +1078,7 @@ Relevant Artifacts: US 10.01.01
 ### 24. 
 Name: **NOTIFY**
 
-Participating actors: UserP, 4, 9, 11, 19
+Participating actors: UserP, UserR
 
 Goal: Notify UserR of a bid
 
@@ -1121,7 +1121,7 @@ Relevant Artifacts: US 05.03.01
 ### 25. 
 Name: **RETRIEVAL**
 
-Participating actors: User, 4, 6, 19
+Participating actors: User
 
 Goal: Successfully retrieve and see the contact information of a username.
 
@@ -1157,7 +1157,7 @@ Relevant Artifacts: US 03.03.01
 ### 26. 
 Name: **CONNECTIVITY**
 
-Participating actors: UserR, 4, 6, 8
+Participating actors: UserR
 
 Goal: Allow UserR’s offline changes to tasks, to be displayed when they regain connectivity.
 
@@ -1198,7 +1198,7 @@ Relevant Artifacts: US 08.01.01
 ### 27. 
 Name: **ADD PHOTO**
 
-Participating actors: UserR, 8, 10
+Participating actors: UserR
 
 Goal: Allow UserR to add a photograph to their task.
 
@@ -1233,7 +1233,7 @@ Relevant Artifacts: US 09.01.01
 ### 28. 
 Name: **DELETE PHOTO**
 
-Participating actors: UserR, 8, 10
+Participating actors: UserR
 
 Goal: Allow UserR to delete a photograph to their task.
 
