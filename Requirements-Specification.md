@@ -609,8 +609,9 @@ Exception(Basic Flow):
 
 1.1  System displays an error.
 
+<br />
 
-Exception(Basic Flow):
+Exception(Alternate Flow):
 
 1.   UserP’s Tasks information does not load correctly.
 
@@ -1179,7 +1180,15 @@ While offline,
 2. UserR requests to edit their tasks
 3. System then updates the task list when they regain connectivity
 
-Exception: 
+Exception(Basic Flow): 
+
+3.   Could not update changes when UserR regains connectivity.
+
+3.1  System displays an error.
+
+<br />
+
+Exception(Alternate Flow): 
 
 3.   Could not update changes when UserR regains connectivity.
 
