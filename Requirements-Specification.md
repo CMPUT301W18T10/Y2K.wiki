@@ -1,4 +1,4 @@
-### 1. 
+### Use Case 1. 
 Name: **LOGIN**
 
 Participating actors: User
@@ -23,8 +23,6 @@ Basic flow:
 7. User logs in
 8. System authenticates the user’s account
 
-Alternate flow: NONE
-
 Exception:
 
 7. Information requirements when logging in is incorrect
@@ -40,12 +38,14 @@ Qualities: NONE
 
 Relevant Artifacts: NONE
 
+**Test Case:**
+1.
 
 
 
 ***
 
-### 2. 
+### Use Case 2. 
 Name: **CREATE ACCOUNT**
 
 Participating actors: User
@@ -70,9 +70,15 @@ Basic flow:
 9. System prompts user to login
 10. User then logins in.
 
-Alternate flow: NONE
-
 Exception:
+
+4.   Username is not unique.
+
+4.1  System displays an error.
+
+4.2  System returns to step 3.
+ 
+<br />
 
 10. Information requirements when creating an account is incorrect. 
 (i.e. missing information)
@@ -83,24 +89,17 @@ Exception:
 
 <br />
 
-4.   Username is not unique.
-
-4.1  System displays an error.
-
-4.2  System returns to step 3.
- 
-<br />
-
 Qualities: NONE
 
 Relevant Artifacts: US 03.01.01, US 03.02.01
 
-
+**Test Case:**
+1.
 
 
 
 ***
-### 3. 
+### Use Case 3. 
 Name: **SELECT HOME PAGE OPTIONS**
 
 Participating actors: User
@@ -118,26 +117,7 @@ Basic flow:
 2. System prompts user to either Find a code or post a code
 3. User then selects find a code
 
-Alternate flow:
-1. System displays homepage options
-2. System prompts user to either Find a code or Share a code
-3. User then Selects Share a home
-
-Exception(Basic Flow):
-
-1.   User contact information is not shown on the homepage.
- 
-1.1  System displays an error.
-
-<br />
-
-3.   User selects a homepage option and nothing occurs
-
-3.1  System displays an error.
-
-<br />
-
-Exception(Alternate Flow):
+Exception:
 
 1.   User contact information is not shown on the homepage.
  
@@ -155,12 +135,13 @@ Qualities: NONE
 
 Relevant Artifacts: US 03.03.01
 
-
+**Test Case:**
+1.
 
 
 
 ***
-### 4. 
+### Use Case 4. 
 Name: **VIEW USER PROFILE**
 
 Participating actors: User
@@ -177,8 +158,6 @@ Basic flow:
 1. System displays the user’s account information
 2. User then views their account information
 
-Alternate flow: NONE
-
 Exception: 
 
 1.   User is missing information on their user account.
@@ -191,11 +170,12 @@ Qualities: NONE
 
 Relevant Artifacts: US 03.03.01
 
-
+**Test Case:**
+1.
 
 
 ***
-### 5. 
+### Use Case 5. 
 Name: **EDIT USER PROFILE**
 
 Participating actors: User
@@ -215,8 +195,6 @@ Basic flow:
 4. User edits their contact information
 5. System displays the user’s updated account information
 
-Alternate flow: NONE
-
 Exception:
 
 1.   User is missing information on their user account.
@@ -235,12 +213,13 @@ Qualities: NONE
 
 Relevant Artifacts: US 03.02.01 US 03.03.01
 
-
+**Test Case:**
+1.
 
 
 
 ***
-### 6. 
+### Use Case 6. 
 Name: **VIEW TASK PAGE**
 
 Participating actors: User
@@ -257,8 +236,6 @@ Basic flow:
 1. System displays the tasks to the user
 2. User then views their tasks
 
-Alternate flow: NONE
-
 Exception: 
 
 1.   User’s Tasks do not show correctly.
@@ -271,11 +248,14 @@ Qualities: NONE
 
 Relevant Artifacts: US 02.01.01, US 01.02.01
 
+**Test Case:**
+1.
+
 
 
 
 ***
-### 7. 
+### Use Case 7. 
 Name: **SELECT TASK**
 
 Participating actors: User
@@ -297,9 +277,6 @@ Basic flow:
 6. User selects an option. 
 7. System then carries out option selected by the user
 
-Alternate flow: NONE
-
-
 Exception: 
 
 2.   User’s Tasks do not show correctly.
@@ -318,12 +295,14 @@ Qualities: NONE
 
 Relevant Artifacts: US 02.01.01, US 01.02.01, US 05.04.01
 
+**Test Case:**
+1.
 
 
 
 
 ***
-### 8. 
+### Use Case 8. 
 Name: **ADD TASK**
 
 Participating actors: UserR
@@ -346,15 +325,9 @@ Basic flow:
 
 <br />
 
-Alternate flow:
-1. System prompts UserR to enter the information required for their new task. 
-2. UserR then clicks on the cancel task button.
-3. System returns UserR back to the Task page.
+Exception:
 
-
-Exception(Basic Flow):
-
-4.   Information requirements in adding a task is missing.
+4.   Information requirements in adding a task is missing and/or Task title is longer than 30 characters and/or Task description is more than 300 characters.
 
 4.1  System displays an error.
 
@@ -362,31 +335,9 @@ Exception(Basic Flow):
 
 <br />
 
-4.   Click on the add task button and nothing occurs.
+4.   Click on the add task button and nothing occurs or  Click on the add task button something unexpected occurs (i.e. takes you to the user profile).
 
 4.1  System displays an error.
-
-<br />
-
-4.   Click on the add task button something unexpected occurs (i.e. takes you to the user profile).
-
-4.1  System displays an error.
-
-<br />
-
-4.   Task title is longer than 30 characters.
-
-4.1  System displays an error.
-
-4.2  System returns to step 1.
-
-<br />
-
-4.   Task description is more than 300 characters.
-
-4.1  System displays an error.
-
-4.2  System returns to step 1.
 
 <br />
 
@@ -396,22 +347,17 @@ Exception(Basic Flow):
 
 <br />
 
-Exception(Alternate Flow):
-
-2.   UserR selects the cancel button but nothing happens or something unexpected occurs.
-
-2.1  System displays an error.
-
-<br />
-
 Qualities: NONE
 
 Relevant Artifacts: US 01.01.01, US 01.01.02, US 01.01.03, US 02.02.01, US 08.01.01
 
+**Test Case:**
+1.
+
 
 
 ***
-### 9. 
+### Use Case 9. 
 Name: **DELETE TASKS**
 
 Participating actors: UserR
@@ -432,15 +378,7 @@ Basic flow:
 5. UserR selects “Yes”
 6. Task is deleted.
 
-Alternate flow:
-1. UserR selects an existing task. 
-2. System displays the details of the existing task in the View Task page.
-3. UserR selects the delete button.
-4. System displays a confirmation pop-up.
-5. UserR selects “NO”.
-6. Task is not deleted.
-
-Exception(Basic Flow):
+Exception:
 
 1.   There are no existing tasks.
 
@@ -454,23 +392,16 @@ Exception(Basic Flow):
 
 <br />
 
-Exception(Alternate Flow):
-
-6.   Task is removed when userR cancels selects "NO".
-
-6.1  System displays an error.
-
-
-<br />
-
 Qualities: NONE
 
 Relevant Artifacts: US 01.04.01
 
+**Test Case:**
+1.
 
 
 ***
-### 10. 
+### Use Case 10. 
 Name: **VIEW REQUESTED TASKS**
 
 Participating actors: UserR
@@ -486,32 +417,20 @@ Postcondition: UserR is shown task information.
 Basic flow: 
 1. System displays the tasks to the user, with its task provider username, title, status, and accepted bid.
 2. UserR then views their tasks
-
-Alternate flow:
-1. System displays the tasks to the UserR
-2. UserR then views their tasks
 3. UserR then selects on location
 4. System Views location on a map
 
-Exception(Basic Flow):
+Exception:
 
-2.   UserR’s Tasks do not show correctly.
+1.   UserR’s Tasks do not show correctly.
 
-2.1  System displays an error.
-
-<br />
-
-Exception(Alternate Flow):
-
-2.   UserR’s Tasks do not show correctly.
-
-2.1  System displays an error.
+1.1  System displays an error.
 
 <br />
 
-4.   UserR cannot select location on task description
+3.   UserR cannot select location on task description
 
-4.1  System displays an error.
+3.1  System displays an error.
 
 <br />
 
@@ -519,12 +438,13 @@ Qualities: NONE
 
 Relevant Artifacts: US 02.01.01, US 05.05.01, US 06.02.01, US 09.02.01, US 10.02.01, US 10.03.01
 
-
+**Test Case:**
+1.
 
 
 
 ***
-### 11. 
+### Use Case 11. 
 Name: **EDIT REQUESTED TASKS**
 
 Participating actors: UserR
@@ -540,23 +460,10 @@ Postcondition: UserR’s is shown task information.
 Basic flow:
 1. System displays the tasks to the UserR
 2. UserR then views their tasks
+3. UserR then edits the task information
+4. System then saves UserR's changes.
 
-Alternate flow:
-1. System displays the tasks to the UserR
-2. UserR then views their tasks
-3. UserR then selects on location
-4. System Views location on a map
-
-
-Exception(Basic Flow):
-
-1.   UserR’s Tasks do not show correctly.
-
-1.1  System displays an error.
-
-<br />
-
-Exception(Alternate Flow):
+Exception:
 
 1.   UserR’s Tasks do not show correctly.
 
@@ -570,16 +477,21 @@ Exception(Alternate Flow):
 
 <br />
 
+4.   System does not save UserR's Changes
+
+4.1  Sytem displays an error message
+
 Qualities: NONE
 
 Relevant Artifacts: US 01.03.01, US 08.01.01
 
-
+**Test Case:**
+1.
 
 
 
 ***
-### 12. 
+### Use Case 12. 
 Name: **VIEW PROVIDED TASKS**
 
 Participating actors: UserP
@@ -595,23 +507,11 @@ Postcondition: UserP’s is shown task information
 Basic flow:
 1. System displays task description to the UserP
 2. UserP then views their tasks with task requester username, title, status, lowest bid so far, and my bid.
-
-Alternate flow:
-1. System displays task description to the UserP
-2. UserP then views their tasks
 3. UserP selects location
 4. System Views location on maps
 
 
-Exception(Basic Flow):
-
-1.   UserP’s Tasks information does not load correctly.
-
-1.1  System displays an error.
-
-<br />
-
-Exception(Alternate Flow):
+Exception:
 
 1.   UserP’s Tasks information does not load correctly.
 
@@ -629,11 +529,12 @@ Qualities: NONE
 
 Relevant Artifacts: US 02.01.01, US 05.02.01, US 06.01.01
 
-
+**Test Case:**
+1.
 
 
 ***
-### 13. 
+### Use Case 13. 
 Name: **CHANGE STATUS TO BIDDED**
 
 Participating actors: UserP
@@ -655,8 +556,6 @@ Basic flow:
 6. UserP then enters a bid amount
 7. System then changes status of the task from “requested” to “bidded”
 
-Alternate flow: NONE
-
 Exception: 
 
 6.   UserP enters an incorrect bid amount (Ex. “$-12”).
@@ -677,12 +576,13 @@ Qualities: NONE
 
 Relevant Artifacts: US 05.01.01, US 02.02.01
 
-
+**Test Case:**
+1.
 
 
 
 ***
-### 14. 
+### Use Case 14. 
 Name: **CHANGE STATUS TO ASSIGNED**
 
 Participating actors: UserR
@@ -700,8 +600,6 @@ Basic flow:
 2. UserR then accepts bid
 3. System then removes all other bids except the selected bid
 4. System then updates status to “assigned”
-
-Alternate flow: None
 
 Exception:
 
@@ -721,12 +619,13 @@ Qualities: NONE
 
 Relevant Artifacts: US 05.06.01, US 02.02.01
 
-
+**Test Case:**
+1.
 
 
 
 ***
-### 15. 
+### Use Case 15. 
 Name: **CHANGE STATUS TO DONE**
 
 Participating actors: UserR
@@ -746,8 +645,6 @@ Basic flow:
 4. UserR changes status to “done”
 5. System then updates status
 
-Alternate flow: None
-
 Exception: 
 
 5.   UserR changes status to “done” but no update to status occurs.
@@ -760,12 +657,13 @@ Qualities: NONE
 
 Relevant Artifacts: US 07.01.01, US 02.02.01
 
-
+**Test Case:**
+1.
 
 
 
 ***
-### 16. 
+### Use Case 16. 
 Name: **CHANGE STATUS TO REQUESTED**
 
 Participating actors: UserR
@@ -785,8 +683,6 @@ Basic flow:
 4. UserR changes status to “requested” 
 5. System then updates status 
 
-Alternate flow: None
-
 Exception: 
 
 5.   UserR changes status to “requested” but no update to status occurs.
@@ -799,12 +695,13 @@ Qualities: NONE
 
 Relevant Artifacts: US 07.02.01
 
-
+**Test Case:**
+1.
 
 
 
 ***
-### 17. 
+### Use Case 17. 
 Name: **ACCEPT BID**
 
 Participating actors: UserR
@@ -822,8 +719,6 @@ Basic flow:
 2. UserR then accepts bid
 3. System then removes all other bids except the selected bid
 
-Alternate flow: NONE
-
 Exception: 
 
 2.   UserR cannot accept a bid.
@@ -836,11 +731,12 @@ Qualities: NONE
 
 Relevant Artifacts: US 05.06.01
 
-
+**Test Case:**
+1.
 
 
 ***
-### 18. 
+### Use Case 18. 
 Name: **DECLINE BIDS**
 
 Participating actors: UserR
@@ -858,8 +754,6 @@ Basic flow:
 2. UserR then declines bid
 3. System then removes the declined bid
 
-Alternate flow: None
-
 Exception: 
 
 2.   UserR selects decline bid and bid is not removed from list of bids.
@@ -872,11 +766,12 @@ Qualities: NONE
 
 Relevant Artifacts: US 05.07.01
 
-
+**Test Case:**
+1.
 
 
 ***
-### 19. 
+### Use Case 19. 
 Name: **CLEAR OTHER BIDS**
 
 Participating actors: UserR
@@ -894,8 +789,6 @@ Basic flow:
 2. UserR then accepts bid
 3. System then removes all other bids except the selected bid
 
-Alternate flow: None
-
 Exception: 
 
 3.   Other bids are not removed when UserR selects on accept bid.
@@ -908,12 +801,13 @@ Qualities: NONE
 
 Relevant Artifacts: US 05.06.01
 
-
+**Test Case:**
+1.
 
 
 
 ***
-### 20. 
+### Use Case 20. 
 Name: **SEARCH**
 
 Participating actors: UserP
@@ -932,8 +826,6 @@ Basic flow:
 3. System prompts UserP to enter keywords to be searched
 4. UserP enters keywords
 5. The system displays the task with task requester username, title, status, lowest bid so far (if any).
-
-Alternate flow: NONE
 
 Exception:
 
@@ -956,11 +848,12 @@ Qualities: NONE
 
 Relevant Artifacts: US 04.01.01, US 04.02.01
 
-
+**Test Case:**
+1. [SearchTest](https://github.com/CMPUT301W18T10/Y2K/blob/master/Syn-Tax/app/src/androidTest/java/com/example/syn_tax/TestSearch.java)
 
 
 ***
-### 21. 
+### Use Case 21. 
 Name: **VIEW LOCATION**
 
 Participating actors: User
@@ -979,8 +872,6 @@ Basic flow:
 3. System prompts the user to view location of a task
 4. User then views the location of the task
 
-Alternate flow:  None
-
 Exception: 
 
 4.   Could not display the location of the task.
@@ -993,11 +884,12 @@ Qualities: NONE
 
 Relevant Artifacts: US 10.02.01
 
-
+**Test Case:**
+1. [LocationTest](https://github.com/CMPUT301W18T10/Y2K/blob/master/Syn-Tax/app/src/androidTest/java/com/example/syn_tax/TestLocation.java)
 
 
 ***
-### 22. 
+### Use Case 22. 
 Name: **ADD LOCATION**
 
 Participating actors: UserR
@@ -1015,8 +907,6 @@ Basic flow:
 2. System prompts UserR to add a location to their task
 3. UserR adds a location to their task
 
-Alternate flow: None
-
 Exception: 
 
 3.   Could not add a location to their task.
@@ -1029,12 +919,13 @@ Qualities: NONE
 
 Relevant Artifacts: US 10.01.01
 
-
+**Test Case:**
+1. [LocationTest](https://github.com/CMPUT301W18T10/Y2K/blob/master/Syn-Tax/app/src/androidTest/java/com/example/syn_tax/TestLocation.java)
 
 
 
 ***
-### 23. 
+### Use Case 23. 
 Name: **EDIT LOCATION**
 
 Participating actors: UserR
@@ -1051,8 +942,6 @@ Basic flow:
 1. System displays the task’s detail. 
 2. System allows UserR to change the location of a certain task
 3. UserR changes the location of their task
-
-Alternate flow: None
 
 Exception:
 
@@ -1072,11 +961,12 @@ Qualities:  NONE
 
 Relevant Artifacts: US 10.01.01
 
-
+**Test Case:**
+1. [LocationTest](https://github.com/CMPUT301W18T10/Y2K/blob/master/Syn-Tax/app/src/androidTest/java/com/example/syn_tax/TestLocation.java)
 
 
 ***
-### 24. 
+### Use Case 24. 
 Name: **NOTIFY**
 
 Participating actors: UserP, UserR
@@ -1093,8 +983,6 @@ Basic flow:
 1. System displays bid options to UserP
 2. UserP then bids on a task. 
 3. System notifies UserR of task their task being bidded on
-
-Alternate flow: None
 
 Exception: 
 
@@ -1116,11 +1004,9 @@ Relevant Artifacts: US 05.03.01
 
 
 
-
-
 ***
-### 25. 
-Name: **RETRIEVAL**
+### Use Case 25. 
+Name: **CONTACT INFO RETRIEVAL**
 
 Participating actors: User
 
@@ -1137,8 +1023,6 @@ Basic flow:
 2. User selects the username
 3. System allows user to view the contact information corresponding to that user
 
-Alternate flow: NONE
-
 Exception: 
 
 3.   User selects on a username but the contact information corresponding to the username is not shown.
@@ -1151,11 +1035,13 @@ Qualities: NONE
 
 Relevant Artifacts: US 03.03.01
 
+**Test Case:**
+1. [ContactInfoRetrievalTest](https://github.com/CMPUT301W18T10/Y2K/blob/master/Syn-Tax/app/src/androidTest/java/com/example/syn_tax/TestContactInfoRetrieval.java)
 
 
 
 ***
-### 26. 
+### Use Case 26. 
 Name: **CONNECTIVITY**
 
 Participating actors: UserR
@@ -1171,24 +1057,10 @@ Postcondition: UserR’s offline changes to the tasks are displayed once they re
 Basic flow:
 While offline, 
 1. System launches and displays UserR’s Tasks
-2. UserR requests to adds a task
+2. UserR requests to add/edit a task 
 3. System then updates the task list when they regain connectivity
 
-Alternate flow:
-While offline, 
-1. System launches and displays UserR’s Tasks
-2. UserR requests to edit their tasks
-3. System then updates the task list when they regain connectivity
-
-Exception(Basic Flow): 
-
-3.   Could not update changes when UserR regains connectivity.
-
-3.1  System displays an error.
-
-<br />
-
-Exception(Alternate Flow): 
+Exception: 
 
 3.   Could not update changes when UserR regains connectivity.
 
@@ -1200,11 +1072,13 @@ Qualities: NONE
 
 Relevant Artifacts: US 08.01.01
 
+**Test Case:**
+1. [ConnectivityTest](https://github.com/CMPUT301W18T10/Y2K/blob/master/Syn-Tax/app/src/androidTest/java/com/example/syn_tax/TestElasticSearchController.java)
 
 
 
 ***
-### 27. 
+### Use Case 27. 
 Name: **ADD PHOTO**
 
 Participating actors: UserR
@@ -1222,8 +1096,6 @@ Basic flow:
 2. UserR attaches a photograph to their task. 
 3. The system displays UserR’s task with the photograph attached to it.
 
-Alternate flow: NONE
-
 Exception: 
 
 3.  The photograph is not viewable after being added to the task.
@@ -1236,10 +1108,12 @@ Qualities: Each Photograph should be under 65536 bytes
 
 Relevant Artifacts: US 09.01.01
 
+**Test Case:**
+1. [PhotoTest](https://github.com/CMPUT301W18T10/Y2K/blob/master/Syn-Tax/app/src/androidTest/java/com/example/syn_tax/TestPhoto.java)
 
 
 ***
-### 28. 
+### Use Case 28. 
 Name: **DELETE PHOTO**
 
 Participating actors: UserR
@@ -1259,8 +1133,6 @@ Basic flow:
 4. UserR deletes a photograph from that task 
 5. The system displays UserR’s task with the specific photograph deleted
 
-Alternate flow: None
-
 Exception: 
 
 5.   The photograph is still viewable after being deleted.
@@ -1272,3 +1144,6 @@ Exception:
 Qualities: Each Photograph should be under 65536 bytes
 
 Relevant Artifacts: US 09.02.01 US 09.03.01
+
+**Test Case:**
+1. [PhotoTest](https://github.com/CMPUT301W18T10/Y2K/blob/master/Syn-Tax/app/src/androidTest/java/com/example/syn_tax/TestPhoto.java)
