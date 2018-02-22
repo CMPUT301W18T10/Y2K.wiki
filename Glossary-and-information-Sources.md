@@ -36,44 +36,45 @@ A user using our app can be both a user requester(code requested to be completed
 
 ●      8= add task- add a new task
 
-●      9= view requested tasks- view tasks a userrequester has requested
+●      9= delete task- delete an existing task
 
-●      10= edit requested tasks - allows userrequester to edit their requested tasks
+●      10= view requested tasks- view tasks a userrequester has requested
 
-●      11= view provided tasks- allows user provider to view their bidded on tasks
+●      11= edit requested tasks - allows userrequester to edit their requested tasks
 
-●      12= change status to bidded-changing the status of a task to bidded when a task is bidded on
+●      12= view provided tasks- allows user provider to view their bidded on tasks
 
-●      13= change status to assigned- change status of a task to assigned when a task has been                                             
-           assigned
+●      13= change status to bidded-changing the status of a task to bidded when a task is bidded on
 
-●      14= change status to done- change status of a task to done when its been completed
+●      14= change status to assigned- change status of a task to assigned when a task has been assigned
 
-●      15= change status to requested- change status of a task to requested when a task is requested
+●      15= change status to done- change status of a task to done when its been completed
 
-●      16= accept bid- accept a bid on a task
+●      16= change status to requested- change status of a task to requested when a task is requested
 
-●      17= decline bids- decline a bid on a task
+●      17= accept bid- accept a bid on a task
 
-●      18= clear other bids- clear other bids on a task
+●      18= decline bids- decline a bid on a task
 
-●      19= search- search for a task
+●      19= clear other bids- clear other bids on a task
 
-●      20= view location- view a location of a task
+●      20= search- search for a task
 
-●      21= add location- add a location to a task
+●      21= view location- view a location of a task
 
-●      22= edit location- edit a location of a task
+●      22= add location- add a location to a task
 
-●      23= notify- when new task is added 
+●      23= edit location- edit a location of a task
 
-●      24= retrieval- retrieve edited or added task information when user makes changes offline
+●      24= notify- when new task is added 
 
-●      25= connectivity- be able to make changes to a task when offline
+●      25= retrieval- retrieve edited or added task information when user makes changes offline
 
-●      26= add photo- adding a photo to a task
+●      26= connectivity- be able to make changes to a task when offline
 
-●      27= delete photo- deleting a photo to a task
+●      27= add photo- adding a photo to a task
+
+●      28= delete photo- deleting a photo to a task
 
 
 
