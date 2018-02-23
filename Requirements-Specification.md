@@ -136,7 +136,7 @@ Qualities: NONE
 Relevant Artifacts: US 03.03.01
 
 **Test Case:**
-1.
+1.[HomepageOptionsTest](https://github.com/CMPUT301W18T10/Y2K/blob/master/Syn-Tax/app/src/androidTest/java/com/example/syn_tax/TestHomepage.java)
 
 
 
