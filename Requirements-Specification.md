@@ -885,7 +885,7 @@ Qualities: NONE
 Relevant Artifacts: US 10.02.01
 
 **Test Case:**
-1. [LocationTest](https://github.com/CMPUT301W18T10/Y2K/blob/master/Syn-Tax/app/src/androidTest/java/com/example/syn_tax/TestLocation.java)
+1. [GeolocationTest](https://github.com/CMPUT301W18T10/Y2K/blob/master/Syn-Tax/app/src/androidTest/java/com/example/syn_tax/TestGeolocation.java)
 
 
 ***
@@ -920,7 +920,7 @@ Qualities: NONE
 Relevant Artifacts: US 10.01.01
 
 **Test Case:**
-1. [LocationTest](https://github.com/CMPUT301W18T10/Y2K/blob/master/Syn-Tax/app/src/androidTest/java/com/example/syn_tax/TestLocation.java)
+1. [GeolocationTest](https://github.com/CMPUT301W18T10/Y2K/blob/master/Syn-Tax/app/src/androidTest/java/com/example/syn_tax/TestGeolocation.java)
 
 
 
@@ -962,7 +962,8 @@ Qualities:  NONE
 Relevant Artifacts: US 10.01.01
 
 **Test Case:**
-1. [LocationTest](https://github.com/CMPUT301W18T10/Y2K/blob/master/Syn-Tax/app/src/androidTest/java/com/example/syn_tax/TestLocation.java)
+1. [GeolocationTest](https://github.com/CMPUT301W18T10/Y2K/blob/master/Syn-Tax/app/src/androidTest/java/com/example/syn_tax/TestGeolocation.java)
+
 
 
 ***
@@ -1001,6 +1002,10 @@ Exception:
 Qualities: NONE
 
 Relevant Artifacts: US 05.03.01
+
+**Test Case:**
+1. [NotifyTest](https://github.com/CMPUT301W18T10/Y2K/blob/master/Syn-Tax/app/src/androidTest/java/com/example/syn_tax/NotifyTest.java)
+
 
 
 
