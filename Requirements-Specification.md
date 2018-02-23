@@ -39,7 +39,7 @@ Qualities: NONE
 Relevant Artifacts: NONE
 
 **Test Case:**
-1.[LoginTest] (https://github.com/CMPUT301W18T10/Y2K/blob/master/Syn-Tax/app/src/androidTest/java/com/example/syn_tax/TestLogin.java)
+1. [LoginTest](https://github.com/CMPUT301W18T10/Y2K/blob/master/Syn-Tax/app/src/androidTest/java/com/example/syn_tax/TestLogin.java)
 
 
 
@@ -94,7 +94,7 @@ Qualities: NONE
 Relevant Artifacts: US 03.01.01, US 03.02.01
 
 **Test Case:**
-1.[CreateAccountTest] (https://github.com/CMPUT301W18T10/Y2K/blob/master/Syn-Tax/app/src/androidTest/java/com/example/syn_tax/TestCreateAccount.java)
+1. [CreateAccountTest](https://github.com/CMPUT301W18T10/Y2K/blob/master/Syn-Tax/app/src/androidTest/java/com/example/syn_tax/TestCreateAccount.java)
 
 
 
@@ -171,7 +171,7 @@ Qualities: NONE
 Relevant Artifacts: US 03.03.01
 
 **Test Case:**
-1.[ViewUserProfileTest] (https://github.com/CMPUT301W18T10/Y2K/blob/master/Syn-Tax/app/src/androidTest/java/com/example/syn_tax/TestUserProfile.java)
+1. [ViewUserProfileTest](https://github.com/CMPUT301W18T10/Y2K/blob/master/Syn-Tax/app/src/androidTest/java/com/example/syn_tax/TestUserProfile.java)
 
 
 ***
@@ -214,7 +214,7 @@ Qualities: NONE
 Relevant Artifacts: US 03.02.01 US 03.03.01
 
 **Test Case:**
-1.[EditUserProfileTest] (https://github.com/CMPUT301W18T10/Y2K/blob/master/Syn-Tax/app/src/androidTest/java/com/example/syn_tax/TestEditUserProfile.java)
+1. [EditUserProfileTest](https://github.com/CMPUT301W18T10/Y2K/blob/master/Syn-Tax/app/src/androidTest/java/com/example/syn_tax/TestEditUserProfile.java)
 
 
 
@@ -249,7 +249,7 @@ Qualities: NONE
 Relevant Artifacts: US 02.01.01, US 01.02.01
 
 **Test Case:**
-1.[ViewTaskPageTest] (https://github.com/CMPUT301W18T10/Y2K/blob/master/Syn-Tax/app/src/androidTest/java/com/example/syn_tax/TestViewTask.java)
+1. [ViewTaskPageTest](https://github.com/CMPUT301W18T10/Y2K/blob/master/Syn-Tax/app/src/androidTest/java/com/example/syn_tax/TestViewTask.java)
 
 
 
@@ -296,7 +296,7 @@ Qualities: NONE
 Relevant Artifacts: US 02.01.01, US 01.02.01, US 05.04.01
 
 **Test Case:**
-1.[MISSING***]
+1. [MISSING***]()
 
 
 
@@ -352,7 +352,7 @@ Qualities: NONE
 Relevant Artifacts: US 01.01.01, US 01.01.02, US 01.01.03, US 02.02.01, US 08.01.01
 
 **Test Case:**
-1.[AddTaskTest] (https://github.com/CMPUT301W18T10/Y2K/blob/master/Syn-Tax/app/src/androidTest/java/com/example/syn_tax/AddTaskTest.java)
+1. [AddTaskTest](https://github.com/CMPUT301W18T10/Y2K/blob/master/Syn-Tax/app/src/androidTest/java/com/example/syn_tax/AddTaskTest.java)
 
 
 
@@ -397,7 +397,7 @@ Qualities: NONE
 Relevant Artifacts: US 01.04.01
 
 **Test Case:**
-1. [DeleteTaskTest] (https://github.com/CMPUT301W18T10/Y2K/blob/master/Syn-Tax/app/src/androidTest/java/com/example/syn_tax/TestTaskR.java)
+1. [DeleteTaskTest](https://github.com/CMPUT301W18T10/Y2K/blob/master/Syn-Tax/app/src/androidTest/java/com/example/syn_tax/TestTaskR.java)
 
 
 ***
@@ -439,7 +439,7 @@ Qualities: NONE
 Relevant Artifacts: US 02.01.01, US 05.05.01, US 06.02.01, US 09.02.01, US 10.02.01, US 10.03.01
 
 **Test Case:**
-1.[ViewTaskRequestedTest] (https://github.com/CMPUT301W18T10/Y2K/blob/master/Syn-Tax/app/src/androidTest/java/com/example/syn_tax/TestTaskR.java)
+1. [ViewTaskRequestedTest](https://github.com/CMPUT301W18T10/Y2K/blob/master/Syn-Tax/app/src/androidTest/java/com/example/syn_tax/TestTaskR.java)
 
 
 
@@ -486,7 +486,7 @@ Qualities: NONE
 Relevant Artifacts: US 01.03.01, US 08.01.01
 
 **Test Case:**
-1.[EditTaskRequestedTest] (https://github.com/CMPUT301W18T10/Y2K/blob/master/Syn-Tax/app/src/androidTest/java/com/example/syn_tax/TestTaskR.java)
+1. [EditTaskRequestedTest](https://github.com/CMPUT301W18T10/Y2K/blob/master/Syn-Tax/app/src/androidTest/java/com/example/syn_tax/TestTaskR.java)
 
 
 
@@ -530,7 +530,7 @@ Qualities: NONE
 Relevant Artifacts: US 02.01.01, US 05.02.01, US 06.01.01
 
 **Test Case:**
-1. [ViewTaskProvidedTest] (https://github.com/CMPUT301W18T10/Y2K/blob/master/Syn-Tax/app/src/androidTest/java/com/example/syn_tax/TestViewTaskp.java)
+1. [ViewTaskProvidedTest](https://github.com/CMPUT301W18T10/Y2K/blob/master/Syn-Tax/app/src/androidTest/java/com/example/syn_tax/TestViewTaskp.java)
 
 
 ***
