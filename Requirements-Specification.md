@@ -249,7 +249,7 @@ Qualities: NONE
 Relevant Artifacts: US 02.01.01, US 01.02.01
 
 **Test Case:**
-1. [ViewTaskPageTest](https://github.com/CMPUT301W18T10/Y2K/blob/master/Syn-Tax/app/src/androidTest/java/com/example/syn_tax/TestViewTask.java)
+1. [TaskPageTest](https://github.com/CMPUT301W18T10/Y2K/blob/master/Syn-Tax/app/src/androidTest/java/com/example/syn_tax/TestViewTask.java)
 
 
 
