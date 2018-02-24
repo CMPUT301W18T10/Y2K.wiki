@@ -577,7 +577,7 @@ Qualities: NONE
 Relevant Artifacts: US 05.01.01, US 02.02.01
 
 **Test Case:**
-1.
+1. [TaskStatusTest](https://github.com/CMPUT301W18T10/Y2K/blob/master/Syn-Tax/app/src/androidTest/java/com/example/syn_tax/TestTaskStatus.java)
 
 
 
@@ -620,7 +620,7 @@ Qualities: NONE
 Relevant Artifacts: US 05.06.01, US 02.02.01
 
 **Test Case:**
-1.
+1. [TaskStatusTest](https://github.com/CMPUT301W18T10/Y2K/blob/master/Syn-Tax/app/src/androidTest/java/com/example/syn_tax/TestTaskStatus.java)
 
 
 
@@ -658,7 +658,7 @@ Qualities: NONE
 Relevant Artifacts: US 07.01.01, US 02.02.01
 
 **Test Case:**
-1.
+1. [TaskStatusTest](https://github.com/CMPUT301W18T10/Y2K/blob/master/Syn-Tax/app/src/androidTest/java/com/example/syn_tax/TestTaskStatus.java)
 
 
 
@@ -696,7 +696,7 @@ Qualities: NONE
 Relevant Artifacts: US 07.02.01
 
 **Test Case:**
-1.
+1. [TaskStatusTest](https://github.com/CMPUT301W18T10/Y2K/blob/master/Syn-Tax/app/src/androidTest/java/com/example/syn_tax/TestTaskStatus.java)
 
 
 
@@ -732,7 +732,7 @@ Qualities: NONE
 Relevant Artifacts: US 05.06.01
 
 **Test Case:**
-1.
+1. [TaskBidTest](https://github.com/CMPUT301W18T10/Y2K/blob/master/Syn-Tax/app/src/androidTest/java/com/example/syn_tax/TestBid.java)
 
 
 ***
@@ -767,7 +767,7 @@ Qualities: NONE
 Relevant Artifacts: US 05.07.01
 
 **Test Case:**
-1.
+1. [TaskBidTest](https://github.com/CMPUT301W18T10/Y2K/blob/master/Syn-Tax/app/src/androidTest/java/com/example/syn_tax/TestBid.java)
 
 
 ***
@@ -802,7 +802,7 @@ Qualities: NONE
 Relevant Artifacts: US 05.06.01
 
 **Test Case:**
-1.
+1. [TaskBidTest](https://github.com/CMPUT301W18T10/Y2K/blob/master/Syn-Tax/app/src/androidTest/java/com/example/syn_tax/TestBid.java)
 
 
 
