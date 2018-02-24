@@ -397,7 +397,7 @@ Qualities: NONE
 Relevant Artifacts: US 01.04.01
 
 **Test Case:**
-1. [DeleteTaskTest](https://github.com/CMPUT301W18T10/Y2K/blob/master/Syn-Tax/app/src/androidTest/java/com/example/syn_tax/TestTaskR.java)
+1. [TaskTestRequested](https://github.com/CMPUT301W18T10/Y2K/blob/master/Syn-Tax/app/src/androidTest/java/com/example/syn_tax/TestTaskR.java)
 
 
 ***
@@ -439,7 +439,7 @@ Qualities: NONE
 Relevant Artifacts: US 02.01.01, US 05.05.01, US 06.02.01, US 09.02.01, US 10.02.01, US 10.03.01
 
 **Test Case:**
-1. [ViewTaskRequestedTest](https://github.com/CMPUT301W18T10/Y2K/blob/master/Syn-Tax/app/src/androidTest/java/com/example/syn_tax/TestTaskR.java)
+1. [TaskTestRequested](https://github.com/CMPUT301W18T10/Y2K/blob/master/Syn-Tax/app/src/androidTest/java/com/example/syn_tax/TestTaskR.java)
 
 
 
@@ -486,7 +486,7 @@ Qualities: NONE
 Relevant Artifacts: US 01.03.01, US 08.01.01
 
 **Test Case:**
-1. [EditTaskRequestedTest](https://github.com/CMPUT301W18T10/Y2K/blob/master/Syn-Tax/app/src/androidTest/java/com/example/syn_tax/TestTaskR.java)
+1. [TaskTestRequested](https://github.com/CMPUT301W18T10/Y2K/blob/master/Syn-Tax/app/src/androidTest/java/com/example/syn_tax/TestTaskR.java)
 
 
 
@@ -530,7 +530,7 @@ Qualities: NONE
 Relevant Artifacts: US 02.01.01, US 05.02.01, US 06.01.01
 
 **Test Case:**
-1. [ViewTaskProvidedTest](https://github.com/CMPUT301W18T10/Y2K/blob/master/Syn-Tax/app/src/androidTest/java/com/example/syn_tax/TestViewTaskp.java)
+1. [TaskTestProvided](https://github.com/CMPUT301W18T10/Y2K/blob/master/Syn-Tax/app/src/androidTest/java/com/example/syn_tax/TestViewTaskp.java)
 
 
 ***
