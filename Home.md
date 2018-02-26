@@ -37,8 +37,7 @@ Programmer: Party completing the requesting code.
 
 # **Project Part 3**
 
-[Object Orientated Analysis and Design]
-(https://github.com/CMPUT301W18T10/Y2K/blob/master/doc/FinishedUMLDiagram.png)
+[Object Orientated Analysis and Design](https://github.com/CMPUT301W18T10/Y2K/blob/master/doc/FinishedUMLDiagram.png)
 
 ***
 
