@@ -171,7 +171,7 @@ Qualities: NONE
 Relevant Artifacts: US 03.03.01
 
 **Test Case:**
-1. [ViewUserProfileTest](https://github.com/CMPUT301W18T10/Y2K/blob/master/Syn-Tax/app/src/androidTest/java/com/example/syn_tax/TestUserProfile.java)
+1. [RetrieveUserProfileTest](https://github.com/CMPUT301W18T10/Y2K/blob/master/Syn-Tax/app/src/androidTest/java/com/example/syn_tax/TestContactInfoRetrieval.java)
 
 
 ***
@@ -214,7 +214,7 @@ Qualities: NONE
 Relevant Artifacts: US 03.02.01 US 03.03.01
 
 **Test Case:**
-1. [EditUserProfileTest](https://github.com/CMPUT301W18T10/Y2K/blob/master/Syn-Tax/app/src/androidTest/java/com/example/syn_tax/TestEditUserProfile.java)
+1. [EditUserTest](https://github.com/CMPUT301W18T10/Y2K/blob/master/Syn-Tax/app/src/androidTest/java/com/example/syn_tax/TestEditUserProfile.java)
 
 
 
@@ -249,7 +249,7 @@ Qualities: NONE
 Relevant Artifacts: US 02.01.01, US 01.02.01
 
 **Test Case:**
-1. [TaskPageTest](https://github.com/CMPUT301W18T10/Y2K/blob/master/Syn-Tax/app/src/androidTest/java/com/example/syn_tax/TestViewTask.java)
+1. [TaskTest](https://github.com/CMPUT301W18T10/Y2K/blob/master/Syn-Tax/app/src/androidTest/java/com/example/syn_tax/TestTask.java)
 
 
 
@@ -296,7 +296,7 @@ Qualities: NONE
 Relevant Artifacts: US 02.01.01, US 01.02.01, US 05.04.01
 
 **Test Case:**
-1. [SelectTaskTest](https://github.com/CMPUT301W18T10/Y2K/blob/master/Syn-Tax/app/src/androidTest/java/com/example/syn_tax/TestSelectTask.java)
+1. [TaskTest](https://github.com/CMPUT301W18T10/Y2K/blob/master/Syn-Tax/app/src/androidTest/java/com/example/syn_tax/TestTask.java)
 
 
 
@@ -397,7 +397,7 @@ Qualities: NONE
 Relevant Artifacts: US 01.04.01
 
 **Test Case:**
-1. [TaskTestRequested](https://github.com/CMPUT301W18T10/Y2K/blob/master/Syn-Tax/app/src/androidTest/java/com/example/syn_tax/TestTaskR.java)
+1. [TaskTest](https://github.com/CMPUT301W18T10/Y2K/blob/master/Syn-Tax/app/src/androidTest/java/com/example/syn_tax/TestTask.java)
 
 
 ***
@@ -439,8 +439,7 @@ Qualities: NONE
 Relevant Artifacts: US 02.01.01, US 05.05.01, US 06.02.01, US 09.02.01, US 10.02.01, US 10.03.01
 
 **Test Case:**
-1. [TaskTestRequested](https://github.com/CMPUT301W18T10/Y2K/blob/master/Syn-Tax/app/src/androidTest/java/com/example/syn_tax/TestTaskR.java)
-
+1. [TaskTest](https://github.com/CMPUT301W18T10/Y2K/blob/master/Syn-Tax/app/src/androidTest/java/com/example/syn_tax/TestTask.java)
 
 
 ***
@@ -486,8 +485,7 @@ Qualities: NONE
 Relevant Artifacts: US 01.03.01, US 08.01.01
 
 **Test Case:**
-1. [TaskTestRequested](https://github.com/CMPUT301W18T10/Y2K/blob/master/Syn-Tax/app/src/androidTest/java/com/example/syn_tax/TestTaskR.java)
-
+1. [TaskTest](https://github.com/CMPUT301W18T10/Y2K/blob/master/Syn-Tax/app/src/androidTest/java/com/example/syn_tax/TestTask.java)
 
 
 ***
@@ -530,7 +528,7 @@ Qualities: NONE
 Relevant Artifacts: US 02.01.01, US 05.02.01, US 06.01.01
 
 **Test Case:**
-1. [TaskTestProvided](https://github.com/CMPUT301W18T10/Y2K/blob/master/Syn-Tax/app/src/androidTest/java/com/example/syn_tax/TestViewTaskp.java)
+1. [TaskTest](https://github.com/CMPUT301W18T10/Y2K/blob/master/Syn-Tax/app/src/androidTest/java/com/example/syn_tax/TestTask.java)
 
 
 ***
@@ -885,7 +883,7 @@ Qualities: NONE
 Relevant Artifacts: US 10.02.01
 
 **Test Case:**
-1. [GeolocationTest](https://github.com/CMPUT301W18T10/Y2K/blob/master/Syn-Tax/app/src/androidTest/java/com/example/syn_tax/TestGeolocation.java)
+1. [MapTest](https://github.com/CMPUT301W18T10/Y2K/blob/master/Syn-Tax/app/src/androidTest/java/com/example/syn_tax/TestMap.java)
 
 
 ***
@@ -920,7 +918,7 @@ Qualities: NONE
 Relevant Artifacts: US 10.01.01
 
 **Test Case:**
-1. [GeolocationTest](https://github.com/CMPUT301W18T10/Y2K/blob/master/Syn-Tax/app/src/androidTest/java/com/example/syn_tax/TestGeolocation.java)
+1. [MapTest](https://github.com/CMPUT301W18T10/Y2K/blob/master/Syn-Tax/app/src/androidTest/java/com/example/syn_tax/TestMap.java)
 
 
 
@@ -962,7 +960,7 @@ Qualities:  NONE
 Relevant Artifacts: US 10.01.01
 
 **Test Case:**
-1. [GeolocationTest](https://github.com/CMPUT301W18T10/Y2K/blob/master/Syn-Tax/app/src/androidTest/java/com/example/syn_tax/TestGeolocation.java)
+1. [MapTest](https://github.com/CMPUT301W18T10/Y2K/blob/master/Syn-Tax/app/src/androidTest/java/com/example/syn_tax/TestMap.java)
 
 
 
@@ -1041,7 +1039,7 @@ Qualities: NONE
 Relevant Artifacts: US 03.03.01
 
 **Test Case:**
-1. [ContactInfoRetrievalTest](https://github.com/CMPUT301W18T10/Y2K/blob/master/Syn-Tax/app/src/androidTest/java/com/example/syn_tax/TestContactInfoRetrieval.java)
+1. [RetrieveUserProfileTest](https://github.com/CMPUT301W18T10/Y2K/blob/master/Syn-Tax/app/src/androidTest/java/com/example/syn_tax/TestContactInfoRetrieval.java)
 
 
 
@@ -1078,7 +1076,7 @@ Qualities: NONE
 Relevant Artifacts: US 08.01.01
 
 **Test Case:**
-1. [ConnectivityTest](https://github.com/CMPUT301W18T10/Y2K/blob/master/Syn-Tax/app/src/androidTest/java/com/example/syn_tax/TestElasticSearchController.java)
+1. [ElasticSearchControllerTest](https://github.com/CMPUT301W18T10/Y2K/blob/master/Syn-Tax/app/src/androidTest/java/com/example/syn_tax/TestElasticSearchController.java)
 
 
 
