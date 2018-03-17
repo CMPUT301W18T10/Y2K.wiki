@@ -6,7 +6,6 @@ The team consists of:
 * George Nassar (gnassar)
 * Hamda Mare (hamare)
 * Abdulazeez Ojetola (abdulaze)
-* Ziqing Gao (ziqing2)
 
 ***
 
