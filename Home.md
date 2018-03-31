@@ -53,3 +53,13 @@ Programmer: Party completing the requesting code.
 ***
 
 # **Project Part 5**
+1. [Code Base of Prototype](https://github.com/CMPUT301W18T10/Y2K/tree/master/Syn-Tax)
+2. [Code Documentation](https://github.com/CMPUT301W18T10/Y2K/tree/master/doc)
+3. [Test Cases](https://github.com/CMPUT301W18T10/Y2K/tree/master/Syn-Tax/app/src/androidTest/java/com/example/syn_tax)
+4. [Requirements Specification](https://github.com/CMPUT301W18T10/Y2K/wiki/Requirements-Specification)
+5. [Object-Orientated Analysis and Design](https://github.com/CMPUT301W18T10/Y2K/blob/master/doc/Part4UML.png)
+6. [Google Spreadsheet of Release Planning](https://docs.google.com/spreadsheets/u/1/d/e/2PACX-1vRcCpESzPghkBnnKgPaSiv19Er0m9iWvcjreCklFioD7cs7e10nOLRnK9Fbj7hS66VDJXSxD6ahJ3g5/pubhtml)
+7. [Reuse Statement](https://github.com/CMPUT301W18T10/Y2K/wiki/Resuse-Statement)
+8. [Video Demo]()
+
+***
